@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="nl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Roadbook Stage Vlaamse Ardennen 2027 – Cycling Club 1785</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;700;800&family=Barlow:wght@400;500;600&display=swap">
+<style>
+:root{--ink:#111;--paper:#fff;--soft:#f2f2ee;--brand:#07505a;--accent:#07505a;--line:#d8d8d2;--muted:#555}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--ink:#f3f3ee;--paper:#141414;--soft:#1d1d1d;--line:#333;--muted:#a8a8a0;--accent:#1d8796}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.55 Barlow,system-ui,sans-serif}
+h1,h2,h3{font-family:'Barlow Condensed','Arial Narrow',sans-serif;line-height:1;margin:0;text-transform:uppercase;letter-spacing:.01em}
+a{color:inherit;text-decoration-color:var(--accent);text-underline-offset:3px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+header.top{background:#fff;border-bottom:6px solid var(--accent)}
+header.top img{display:block;width:min(520px,90%);margin:0 auto;padding:14px 0}
+nav{position:sticky;top:0;z-index:5;background:#111;color:#fff;overflow-x:auto;white-space:nowrap}
+nav .wrap{display:flex;gap:6px;padding-top:0;padding-bottom:0}
+nav a{font:700 18px 'Barlow Condensed',sans-serif;text-transform:uppercase;text-decoration:none;padding:12px 14px;letter-spacing:.04em}
+nav a:hover,nav a:focus-visible{background:var(--accent);color:#fff;outline:none}
+.hero{position:relative;min-height:440px;display:flex;align-items:flex-end;color:#fff;background:#222 center/cover}
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(0,0,0,.85),rgba(0,0,0,.1) 65%)}
+.hero .wrap{position:relative;padding-bottom:36px;width:100%}
+.hero .when{display:inline-block;background:var(--accent);color:#fff;font:800 22px 'Barlow Condensed',sans-serif;text-transform:uppercase;padding:4px 12px;margin-bottom:14px}
+.hero h1{font-size:clamp(52px,11vw,124px);font-weight:800}
+.hero p{margin:12px 0 0;font-size:19px;max-width:560px}
+.hero2 img{display:block;width:100%;height:min(62vw,560px);object-fit:cover;object-position:50% 78%}
+.hero2 .band{background:#111;color:#fff;padding:22px 0 26px;border-bottom:6px solid var(--accent)}
+.hero2 .when{display:inline-block;background:var(--accent);color:#fff;font:800 22px 'Barlow Condensed',sans-serif;text-transform:uppercase;padding:4px 12px;margin-bottom:12px}
+.hero2 p{margin:12px 0 0;font-size:19px;color:#e8e8e2}
+.hero2 h1{font-size:clamp(46px,10vw,112px);font-weight:800}
+.sponsors{margin-top:0;background:var(--brand);color:#fff;padding:44px 0 36px}
+.sponsors h2{color:#fff;border-bottom-color:#fff}
+.sponsors h2::before{background:#fff}
+.sponsors img{display:block;width:100%;max-width:980px;height:auto;margin:0 auto}
+.sponsors p{margin:18px 0 0;text-align:center;font:700 22px 'Barlow Condensed',sans-serif;text-transform:uppercase;letter-spacing:.04em;opacity:.85}
+@media(max-width:600px){.sponsors{padding:34px 0 28px}}
+section{padding:56px 0 8px}
+h2{font-size:clamp(34px,6vw,54px);font-weight:800;padding-bottom:10px;border-bottom:4px solid var(--ink);margin-bottom:26px;display:flex;align-items:center;gap:14px}
+h2::before{content:"";width:34px;height:14px;background:var(--accent);transform:skewX(-20deg);flex:none}
+h3{font-size:28px;font-weight:700;margin-bottom:10px}
+.grid{display:grid;gap:22px}
+.g3{grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
+.g2{grid-template-columns:repeat(auto-fit,minmax(320px,1fr));align-items:center}
+.card{background:var(--soft);padding:20px 22px;border-left:6px solid var(--accent)}
+.card ul,.list{margin:0;padding:0;list-style:none}
+.card li{padding:5px 0;border-bottom:1px solid var(--line)}
+.card li:last-child{border:0}
+.img{display:block;width:100%;height:auto}
+.day{margin:0 0 34px}
+.day h3{display:inline-block;background:var(--ink);color:var(--paper);padding:6px 14px 4px;font-size:30px;margin:0}
+.tbl{width:100%;border-collapse:collapse;background:var(--soft);font-size:16px}
+.tbl th{background:var(--accent);color:#fff;text-align:left;font:700 18px 'Barlow Condensed',sans-serif;text-transform:uppercase;padding:8px 12px}
+.tbl td{padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+.tbl td:first-child{font:700 20px 'Barlow Condensed',sans-serif;white-space:nowrap;width:78px}
+.tbl tr.rit td{background:rgba(7,80,90,.16);font-weight:600}
+.scroll{overflow-x:auto}
+.note{margin:14px 0 0;padding:14px 18px;border:2px solid var(--ink);background:var(--paper)}
+.note ul{margin:0;padding-left:20px}
+.note li{margin:3px 0}
+.rit-fig{margin:0;background:#fff;border:2px solid var(--ink)}
+.rit-fig figcaption{background:var(--ink);color:#fff;font:700 24px 'Barlow Condensed',sans-serif;text-transform:uppercase;padding:6px 14px}
+.check{columns:2 230px;column-gap:28px;padding:0;margin:0;list-style:none}
+.check li{break-inside:avoid;padding:6px 0 6px 34px;position:relative}
+.check li::before{content:"";position:absolute;left:0;top:9px;width:20px;height:20px;border:2px solid var(--ink);background:var(--paper)}
+.btn{display:inline-block;background:var(--ink);color:var(--paper);font:700 20px 'Barlow Condensed',sans-serif;text-transform:uppercase;text-decoration:none;padding:10px 18px;margin:4px 8px 4px 0;border-bottom:4px solid var(--accent)}
+.btn:hover,.btn:focus-visible{background:var(--accent);color:#fff;outline:2px solid var(--ink)}
+.addr{font-style:normal;line-height:1.6}
+footer{margin-top:0;background:#111;color:#fff;text-align:center}
+footer .photo{height:300px;background:center/cover}
+footer .wrap{padding:32px 20px 40px}
+footer h2{border:0;justify-content:center;font-size:clamp(30px,6vw,52px);margin:0 0 8px;padding:0}
+footer p{margin:4px 0;color:#ccc}
+footer .tag{color:#7fd0db;font:700 26px 'Barlow Condensed',sans-serif;text-transform:uppercase}
+img.zoom{cursor:zoom-in}
+#lb{position:fixed;inset:0;z-index:20;background:rgba(0,0,0,.94);display:none;overflow:auto;padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom)}
+#lb.on{display:block}
+#lb img{display:block;width:max(100%,900px);max-width:none;margin:56px 0 20px;background:#fff}
+#lb button{position:fixed;top:max(10px,env(safe-area-inset-top));right:12px;z-index:21;font:700 22px 'Barlow Condensed',sans-serif;text-transform:uppercase;background:var(--accent);color:#fff;border:0;padding:10px 18px;min-height:44px}
+@media(max-width:600px){
+body{font-size:16px;padding-left:env(safe-area-inset-left);padding-right:env(safe-area-inset-right)}
+.wrap{padding:0 16px}
+section{padding-top:40px}
+nav a{padding:14px 16px;font-size:19px}
+.hero2 .when{font-size:19px}
+.hero .when{font-size:19px}
+.hero p{font-size:17px}
+.day h3{display:block;font-size:26px}
+.tbl,.tbl tbody{display:block}
+.tbl tr:first-child{display:none}
+.tbl tr{display:grid;grid-template-columns:74px auto 1fr;column-gap:10px;padding:10px 12px;border-bottom:1px solid var(--line);background:var(--soft)}
+.tbl tr.rit{background:rgba(7,80,90,.18)}
+.tbl td{padding:0;border:0;background:none!important}
+.tbl td:nth-child(1){grid-row:1/3;grid-column:1;width:auto;font-size:22px;line-height:1.1}
+.tbl td:nth-child(2){grid-column:2/4;grid-row:1;font-weight:600}
+.tbl td:nth-child(3){grid-column:2;grid-row:2;font-size:14px;color:var(--muted)}
+.tbl td:nth-child(4){grid-column:3;grid-row:2;font-size:14px;color:var(--muted)}
+.tbl td:nth-child(3):not(:empty)::after{content:" ·"}
+.card{padding:16px 18px}
+.card li{padding:9px 0}
+.check li{padding:10px 0 10px 34px}
+.check li::before{top:12px}
+.btn{display:block;text-align:center;margin:8px 0;padding:14px 18px;font-size:22px}
+footer .photo{height:210px}
+}
+@media print{nav{display:none}.hero{min-height:260px}section{break-inside:avoid-page}}
+</style></head><body>
+<header class="top"><img src="images/logo-cc1785.jpg" alt="Cycling Club 1785"></header>
+<nav><div class="wrap"><a href="#crew">Crew</a><a href="#programma">Programma</a><a href="#ritten">Ritten</a><a href="#praktisch">Praktisch</a></div></nav>
+
+<div class="hero2"><img src="images/groep-kapel.jpg" alt="De groep renners voor de Kapelmuurkapel in Geraardsbergen"><div class="band"><div class="wrap"><span class="when">Vrijdag 12 – zondag 14 maart 2027</span><h1>Stage Vlaamse Ardennen</h1><p>Drie dagen fietsen, eten bij Kris, samen op stage in Geraardsbergen</p></div></div></div>
+
+<main class="wrap">
+<section id="locatie"><h2>Locatie</h2>
+<div class="grid g2"><div class="card"><h3>De Kikker</h3>
+<address class="addr">Jeugdherberg ’t Schipken<br>Provinciaal Domein De Gavers<br>Onkerzelestraat 280<br>9500 Geraardsbergen</address></div>
+<img class="img" src="images/de-kikker.jpg" alt="Jeugdherberg De Kikker"></div></section>
+
+<section id="crew"><h2>Crew stage</h2>
+<div class="grid g2" style="margin-bottom:22px"><img class="img" src="images/crew.jpg" alt="Illustratie van de crew met fietsers, volgwagen en kookploeg"><div class="grid">
+<div class="card"><h3>Fietsende begeleiders</h3><ul><li>Nico De Neef</li><li>Thomas Tyberghein</li><li>David Van Driessche</li><li>Thierry Van Audenhove</li><li>Dave Moons</li><li>Youssef Afkir</li><li>Hans Van Loon</li><li>Joeri Pauwels</li><li>Silvie De Decker</li><li>Marlien Niels</li></ul></div></div></div>
+<div class="grid g3">
+<div class="card"><h3>Chauffeurs volgwagens</h3><ul><li>Vanessa Vrijders</li><li>?</li></ul></div>
+<div class="card"><h3>Kookploeg</h3><ul><li>Kris Van Den Broeck</li><li>Filip Steenackers</li><li>Vanessa Vrijders</li><li>Nathalie Vereertbrugghen</li><li>Bart Buelens</li></ul></div></div></section>
+
+<section id="programma"><h2>Programma</h2>
+<div class="day"><h3>Donderdag 11/03</h3><div class="scroll"><table class="tbl"><tr><th>Uur<th>Omschrijving<th>Wie<th>Locatie</tr>
+<tr><td>19u–20u<td>Verzamelen bagage<td>Iedereen<td>Parking Drinkeling</table></div></div>
+
+<div class="day"><h3>Vrijdag 12/03</h3><div class="scroll"><table class="tbl"><tr><th>Uur<th>Omschrijving<th>Wie<th>Locatie</tr>
+<tr><td>12u<td>Verzamelen<td>Iedereen<td>Drinkeling
+<tr class="rit"><td>12u15<td>Vertrek rit 1<td>Renners<td>Drinkeling
+<tr class="rit"><td>16u<td>Aankomst<td>Renners<td>De Kikker
+<tr><td>19u<td>Avondeten chez Kris<td>Iedereen<td>De Kikker
+<tr><td>20u30<td>Debriefing + infomoment<td>Renners<td>De Kikker
+<tr><td>21u<td>Ontspanning / avondanimatie<td>Iedereen<td>De Kikker
+<tr><td>22u<td>Bedtijd<td><td>De Kikker</table></div>
+<div class="note"><ul><li>Voorzie zelf sportdrank en sportvoeding voor de eerste rit.</li><li>In de volgwagen zal er extra drank en voeding aanwezig zijn.</li><li>CC1785 bezorgt indien nodig een attest voor school. Renners die geen toelating krijgen om de school vroeger te verlaten, komen met eigen vervoer naar Geraardsbergen. Zij kunnen wel mee aanschuiven voor het avondeten.</li></ul></div></div>
+
+<div class="day"><h3>Zaterdag 13/03</h3><div class="scroll"><table class="tbl"><tr><th>Uur<th>Omschrijving<th>Wie<th>Locatie</tr>
+<tr><td>8u<td>Ontbijt<td>Iedereen<td>De Kikker
+<tr class="rit"><td>9u30<td>Vertrek rit 2<td>Renners<td>De Kikker
+<tr class="rit"><td>13u30<td>Aankomst<td>Renners<td>De Kikker
+<tr><td>14u<td>Middagmaal<td>Iedereen<td>De Kikker
+<tr><td>15u<td>Fietsonderhoud<td>Renners<td>De Kikker
+<tr><td>17u<td>Ontspanning<td>Renners<td>De Kikker
+<tr><td>19u<td>Avondeten chez Kris<td>Iedereen<td>De Kikker
+<tr><td>20u30<td>Debriefing + infomoment<td>Renners<td>De Kikker
+<tr><td>21u<td>Ontspanning / avondanimatie<td>Iedereen<td>De Kikker
+<tr><td>22u<td>Bedtijd<td><td></table></div>
+<div class="note"><ul><li>CC1785 zorgt voor sportdrank en voeding voor het vertrek van de rit.</li><li>In de volgwagen zal er extra drank en voeding aanwezig zijn.</li></ul></div></div>
+
+<div class="day"><h3>Zondag 14/03</h3><div class="scroll"><table class="tbl"><tr><th>Uur<th>Omschrijving<th>Wie<th>Locatie</tr>
+<tr><td>8u<td>Ontbijt<td>Iedereen<td>De Kikker
+<tr><td>9u<td>Opkuis / bagage verzamelen<td>Iedereen<td>De Kikker
+<tr class="rit"><td>10u30<td>Vertrek rit 3<td>Renners<td>De Kikker
+<tr><td>14u30<td>Verwachte aankomst<td>Iedereen<td>Drinkeling</table></div>
+<div class="note"><ul><li>CC1785 zorgt voor sportdrank en voeding voor het vertrek van de rit.</li><li>In de volgwagen zal er extra drank en voeding aanwezig zijn.</li><li>Het pand wordt verlaten ten laatste om 12u.</li></ul></div></div></section>
+
+<section id="ritten"><h2>De ritten</h2>
+<div class="grid" style="grid-template-columns:1fr;gap:28px">
+<figure class="rit-fig"><figcaption>Rit 1 · vrijdag <small style="font-weight:500;opacity:.7">(tik om te vergroten)</small></figcaption><img class="img zoom" src="images/rit-1.jpg" alt="Route en hoogteprofiel rit 1"></figure>
+<figure class="rit-fig"><figcaption>Rit 2 · zaterdag</figcaption><img class="img zoom" src="images/rit-2.jpg" alt="Route en hoogteprofiel rit 2"></figure>
+<figure class="rit-fig"><figcaption>Rit 3 · zondag</figcaption><img class="img zoom" src="images/rit-3.jpg" alt="Route en hoogteprofiel rit 3"></figure></div></section>
+
+<section id="praktisch"><h2>Praktische informatie</h2>
+<p><a class="btn" href="https://oost-vlaanderen.be/ontspannen/recreatiedomeinen/de-gavers/overnachten/jeugdherberg/voorzieningen-jeugdherberg.html">Voorzieningen jeugdherberg</a>
+<a class="btn" href="https://forms.gle/uq3oJhfGrSGNgnsC7">Infofiche invullen</a></p>
+<div class="grid g2" style="align-items:start;margin-top:18px">
+<div class="card"><h3>Dit voorziet de club</h3><ul><li>Volgwagen tijdens de ritten met isotone drank, sportbars en peperkoek</li><li>Drinkbussen</li><li>Recupshake en beker</li><li>Reservewielen en binnenbanden</li><li>Kuis- en smeerproducten</li><li>Voor elke rit een plan B (verkorte rit) indien nodig</li></ul></div>
+<div class="card"><h3>Dit breng je mee</h3><ul class="check"><li>Fiets (proper, ketting gesmeerd en technisch in orde, check remblokjes en batterijen)<li>Identiteitskaart en vergunning<li>Helm<li>Fietsbril<li>Fietsschoenen + overtrek winter (eventueel reserve)<li>Warme handschoenen (winter!)<li>Clubkledij (labelen aub)<li>Lader voor fietscomputer en fiets (indien nodig)<li>Achterlicht<li>Toiletgerief + handdoeken (lakens zijn voorzien)<li>Slippers<li>Vrijetijdskledij<li>Gezelschapsspel</ul></div></div>
+<div class="note"><ul><li>Vul de infofiche tijdig in (zie ook Spond).</li><li>Is het weer te slecht? Dan vragen we aan de ouders om de renners te halen of te brengen.</li><li>Updates over vertrek en aankomst vind je op <strong>Spond</strong>.</li></ul></div></section>
+</main>
+
+
+
+<footer><div class="photo" style="background-image:url(images/groepsfoto.jpg)"></div><div class="wrap">
+<h2>Veel plezier allemaal!</h2><p class="tag">Laat er ons een mooie stage van maken</p><p>Stage Vlaamse Ardennen · Cycling Club 1785</p></div></footer>
+<div class="sponsors"><div class="wrap"><h2>Met dank aan onze sponsors</h2><img src="images/sponsors.png" alt="Logo’s van de sponsors: Kia by Carrect Meise, Structura immo, Papier Present, Decca, Scott, VGPlastics, Studio Vélo, 5 voor 12 Merchtem, DS-Security, DS Units, Delhaize AD Merchtem, Belisol Asse, Etixx, De Nil, Triple Tree, De Wolf Opticiens en Slagerij Houman"></div></div>
+
+<div id="lb" role="dialog" aria-label="Route vergroot"><button type="button">Sluiten</button><img alt=""></div>
+<script>
+const lb=document.getElementById("lb"),li=lb.querySelector("img");
+document.querySelectorAll("img.zoom").forEach(i=>i.addEventListener("click",()=>{li.src=i.src;li.alt=i.alt;lb.classList.add("on");lb.scrollTop=0}));
+lb.addEventListener("click",e=>{if(e.target!==li)lb.classList.remove("on")});
+document.addEventListener("keydown",e=>{if(e.key==="Escape")lb.classList.remove("on")});
+</script>
+</body></html>
